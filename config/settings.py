@@ -75,7 +75,7 @@ DATABASES = {
         "ENGINE": "django.db.backends.postgresql",
         "NAME": "lms_full",
         "USER": "postgres",
-        "PASSWORD": "Pro_0880",
+        "PASSWORD": "shaxnoza0611",
         "HOST": "127.0.0.1",
         "PORT": "5432",
     }
@@ -118,3 +118,5 @@ USE_TZ = True
 
 STATIC_URL = 'static/'
 AUTH_USER_MODEL="account/User"
+
+
